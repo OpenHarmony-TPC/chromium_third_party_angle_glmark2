@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "glmark2",
+        "License": "GPL-3.0-or-later",
+        "License File": "COPYING",
+        "Version Number": "6edcf02205fd1e8979dc3f3964257a81959b80c8",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/glmark2/glmark2@6edcf02205fd1e8979dc3f3964257a81959b80c8",
+        "Description": "第三方软件glmark2，OpenGL/OpenGL ES基准测试工具"
+    }
+]
